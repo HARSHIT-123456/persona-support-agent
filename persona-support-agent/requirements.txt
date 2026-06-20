@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+sentence-transformers
+streamlit
+pypdf
+python-dotenv
+openai
